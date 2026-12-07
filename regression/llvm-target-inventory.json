@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "llvm_version": "23.1.6",
+  "llvm_version": "23.1.7",
   "stable": [
     "AArch64",
     "AMDGPU",
